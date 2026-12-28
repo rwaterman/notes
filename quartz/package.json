@@ -23,7 +23,7 @@
   },
   "engines": {
     "npm": ">=10.9.2",
-    "node": ">=22"
+    "node": ">=26"
   },
   "keywords": [
     "site generator",
