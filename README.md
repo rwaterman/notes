@@ -14,7 +14,7 @@ AWS account (`rwaterman-dev`, `rwaterman-prod`) owns its account-wide infrastruc
 
 ## Requirements
 
-- Node.js 22 (`quartz/.node-version`)
+- Node.js 26 (`quartz/.node-version`)
 - `yq` (CI uses it to set `baseUrl` per environment)
 - AWS CLI + CDK bootstrap in `us-west-2` and `us-east-1` of both `rwaterman-dev` and
   `rwaterman-prod` for infra work
